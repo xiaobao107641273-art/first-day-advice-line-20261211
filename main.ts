@@ -1,4 +1,4 @@
-// First-day advice as a three-step rule with an explicit threshold.
+// First-day advice: a three-step rule ending in a confidence threshold.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const steps = [
@@ -9,4 +9,4 @@ const steps = [
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", steps.join(" "), "utf8");
-console.log(steps.join(" ").length);
+console.log("chars:", steps.join(" ").length);
